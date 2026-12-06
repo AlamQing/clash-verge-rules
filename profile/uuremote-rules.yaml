@@ -1,0 +1,17 @@
+# Profile Enhancement Rules Template for Clash Verge
+
+prepend:
+  - PROCESS-NAME,UURemote,DIRECT
+  - PROCESS-NAME,UURemoteServer,DIRECT
+  - PROCESS-NAME,UURemoteService,DIRECT
+  - PROCESS-NAME,UURemoteDaemon,DIRECT
+  - PROCESS-NAME,UURemoteHelper,DIRECT
+  - DOMAIN,uuyc.163.com,DIRECT
+  - DOMAIN-SUFFIX,uu.163.com,DIRECT
+  - DOMAIN-SUFFIX,nrd.nie.163.com,DIRECT
+  - DOMAIN-SUFFIX,proxima.nie.netease.com,DIRECT
+  - IP-CIDR,42.186.0.0/16,DIRECT,no-resolve
+
+append: []
+
+delete: []

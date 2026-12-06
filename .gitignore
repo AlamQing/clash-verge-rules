@@ -1,0 +1,13 @@
+# Never commit subscriptions, proxy credentials, runtime configs, or caches
+profiles.yaml
+clash-verge.yaml
+verge.yaml
+dns_config.yaml
+*.mmdb
+*.dat
+cache.db
+logs/
+service-logs/
+backups/
+rule-providers/
+.DS_Store

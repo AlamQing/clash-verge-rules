@@ -1,0 +1,24 @@
+# Profile Enhancement Merge Template for Clash Verge
+
+profile:
+  store-selected: true
+
+# UU Remote needs real destination IPs for the TUN route exclusions.
+# WeChat domains use real IPs and IPv4 to avoid fake-ip scheduling issues and IPv6 fallback stalls.
+dns:
+  ipv6: false
+  fake-ip-filter:
+    - '+.uu.163.com'
+    - 'uuyc.163.com'
+    - '+.nrd.nie.163.com'
+    - '+.proxima.nie.netease.com'
+    - '+.weixin.qq.com'
+    - '+.wechat.com'
+    - '+.weixin.com'
+    - '+.wx.qq.com'
+    - '+.qpic.cn'
+    - '+.qlogo.cn'
+    - '+.local'
+    - '+.lan'
+    - 'localhost'
+    - '+.home.arpa'
